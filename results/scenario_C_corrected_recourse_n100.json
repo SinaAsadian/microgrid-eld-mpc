@@ -1,0 +1,1406 @@
+{
+  "1": [
+    {
+      "seed": 1184966475,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.25612191912665594,
+      "mean_imbalance_before_recourse": 0.05155212115978447
+    },
+    {
+      "seed": 767489932,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12919686124061158,
+      "mean_imbalance_before_recourse": 0.050435950352964644
+    },
+    {
+      "seed": 311707481,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13577553034083412,
+      "mean_imbalance_before_recourse": 0.04749273210368712
+    },
+    {
+      "seed": 1012978730,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1447497670647544,
+      "mean_imbalance_before_recourse": 0.04916958286493844
+    },
+    {
+      "seed": 1349361021,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.08522069910175567,
+      "mean_imbalance_before_recourse": 0.02954652142099688
+    },
+    {
+      "seed": 1840648641,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19893941612410115,
+      "mean_imbalance_before_recourse": 0.05489004163592659
+    },
+    {
+      "seed": 2034097055,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1400882205646008,
+      "mean_imbalance_before_recourse": 0.056199546092676377
+    },
+    {
+      "seed": 84606337,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1526811212691488,
+      "mean_imbalance_before_recourse": 0.06483097334612156
+    },
+    {
+      "seed": 892404271,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.20595331855885135,
+      "mean_imbalance_before_recourse": 0.04552883001034431
+    },
+    {
+      "seed": 1214546397,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1560072247557569,
+      "mean_imbalance_before_recourse": 0.05585408200751668
+    },
+    {
+      "seed": 2059734376,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10880760468609196,
+      "mean_imbalance_before_recourse": 0.036803817220572195
+    },
+    {
+      "seed": 513265208,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18446506591998002,
+      "mean_imbalance_before_recourse": 0.04623973457627142
+    },
+    {
+      "seed": 1479269218,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19125157304031326,
+      "mean_imbalance_before_recourse": 0.054002369384556374
+    },
+    {
+      "seed": 1375852101,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14086945760403635,
+      "mean_imbalance_before_recourse": 0.04937916969631272
+    },
+    {
+      "seed": 1385267460,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19520549734092763,
+      "mean_imbalance_before_recourse": 0.058064984967241495
+    },
+    {
+      "seed": 693741978,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13511746671902114,
+      "mean_imbalance_before_recourse": 0.046956293684279164
+    },
+    {
+      "seed": 1409759372,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13741855802373548,
+      "mean_imbalance_before_recourse": 0.039617154522582486
+    },
+    {
+      "seed": 1992868910,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11845782842523,
+      "mean_imbalance_before_recourse": 0.03938275831800766
+    },
+    {
+      "seed": 1284712942,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.08795865812806491,
+      "mean_imbalance_before_recourse": 0.03440161574821546
+    },
+    {
+      "seed": 1597386980,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21074343613212498,
+      "mean_imbalance_before_recourse": 0.05346219467415241
+    },
+    {
+      "seed": 344539140,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1364697799685768,
+      "mean_imbalance_before_recourse": 0.03812868816761211
+    },
+    {
+      "seed": 1156033284,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1632191985738145,
+      "mean_imbalance_before_recourse": 0.04686489846023709
+    },
+    {
+      "seed": 165816344,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1309096468491009,
+      "mean_imbalance_before_recourse": 0.0398258868273064
+    },
+    {
+      "seed": 233791110,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1549546651614877,
+      "mean_imbalance_before_recourse": 0.04948858830801878
+    },
+    {
+      "seed": 14777164,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1178151155003313,
+      "mean_imbalance_before_recourse": 0.03522914285914618
+    },
+    {
+      "seed": 830275927,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16453022936824446,
+      "mean_imbalance_before_recourse": 0.04316786706406237
+    },
+    {
+      "seed": 1983492734,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1086077549545097,
+      "mean_imbalance_before_recourse": 0.04154490811458225
+    },
+    {
+      "seed": 432546891,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17197883599747454,
+      "mean_imbalance_before_recourse": 0.05653292057394169
+    },
+    {
+      "seed": 1805541078,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.22030423952771727,
+      "mean_imbalance_before_recourse": 0.03170677278955567
+    },
+    {
+      "seed": 1449981844,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18260410470028665,
+      "mean_imbalance_before_recourse": 0.046312499469336334
+    },
+    {
+      "seed": 585400813,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17269233776354742,
+      "mean_imbalance_before_recourse": 0.03608045647199604
+    },
+    {
+      "seed": 896934296,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17231802250661055,
+      "mean_imbalance_before_recourse": 0.032908602664723036
+    },
+    {
+      "seed": 2054122712,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10681016904720231,
+      "mean_imbalance_before_recourse": 0.037656120675546634
+    },
+    {
+      "seed": 504684993,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16283232793088454,
+      "mean_imbalance_before_recourse": 0.04094420060579341
+    },
+    {
+      "seed": 1727149103,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1585929536176871,
+      "mean_imbalance_before_recourse": 0.04145427256968895
+    },
+    {
+      "seed": 333025681,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11987411052675734,
+      "mean_imbalance_before_recourse": 0.041133235982602386
+    },
+    {
+      "seed": 1493319808,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16309697861241146,
+      "mean_imbalance_before_recourse": 0.042641613789216826
+    },
+    {
+      "seed": 1527901168,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11733637856026613,
+      "mean_imbalance_before_recourse": 0.038002490851255545
+    },
+    {
+      "seed": 642941543,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1890045176258135,
+      "mean_imbalance_before_recourse": 0.05251901069432683
+    },
+    {
+      "seed": 607431147,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18239642296510583,
+      "mean_imbalance_before_recourse": 0.04132835263024571
+    },
+    {
+      "seed": 1307328912,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11105816899606746,
+      "mean_imbalance_before_recourse": 0.043496729983547096
+    },
+    {
+      "seed": 254482556,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11696627186505015,
+      "mean_imbalance_before_recourse": 0.04768575848364883
+    },
+    {
+      "seed": 1419545641,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.09882953027387797,
+      "mean_imbalance_before_recourse": 0.044812289006522586
+    },
+    {
+      "seed": 191887297,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1626540929652598,
+      "mean_imbalance_before_recourse": 0.04951154701410485
+    },
+    {
+      "seed": 171378826,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12164550856372536,
+      "mean_imbalance_before_recourse": 0.046299306642243014
+    },
+    {
+      "seed": 1835573567,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1374176393340023,
+      "mean_imbalance_before_recourse": 0.04958979830799465
+    },
+    {
+      "seed": 1198737985,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.15277696457512802,
+      "mean_imbalance_before_recourse": 0.045677134853621605
+    },
+    {
+      "seed": 754260352,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11816288103237893,
+      "mean_imbalance_before_recourse": 0.04576431819223605
+    },
+    {
+      "seed": 688584394,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13226680468191043,
+      "mean_imbalance_before_recourse": 0.05052704331619373
+    },
+    {
+      "seed": 162439091,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1690336615848671,
+      "mean_imbalance_before_recourse": 0.041874364295035764
+    },
+    {
+      "seed": 1871726261,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11028357029031799,
+      "mean_imbalance_before_recourse": 0.044234468330178606
+    },
+    {
+      "seed": 2005738605,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17258523546475768,
+      "mean_imbalance_before_recourse": 0.05131460767211073
+    },
+    {
+      "seed": 589518947,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16349709724591532,
+      "mean_imbalance_before_recourse": 0.05782312446736426
+    },
+    {
+      "seed": 521938590,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12493954427221121,
+      "mean_imbalance_before_recourse": 0.05068356257661626
+    },
+    {
+      "seed": 2003596568,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.08840004065367557,
+      "mean_imbalance_before_recourse": 0.032647543684276
+    },
+    {
+      "seed": 1597777105,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11320884658187547,
+      "mean_imbalance_before_recourse": 0.03678425775618827
+    },
+    {
+      "seed": 1751284362,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14511954543405148,
+      "mean_imbalance_before_recourse": 0.048525909895874686
+    },
+    {
+      "seed": 2032272983,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13050935775501982,
+      "mean_imbalance_before_recourse": 0.0495979771407552
+    },
+    {
+      "seed": 1781590320,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10532310335238337,
+      "mean_imbalance_before_recourse": 0.030785945642959944
+    },
+    {
+      "seed": 2083908567,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1517292751464625,
+      "mean_imbalance_before_recourse": 0.04987706456681377
+    },
+    {
+      "seed": 1065422151,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13703068839062738,
+      "mean_imbalance_before_recourse": 0.03895523983079887
+    },
+    {
+      "seed": 635280415,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10795949524126414,
+      "mean_imbalance_before_recourse": 0.049148199052180964
+    },
+    {
+      "seed": 505392734,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14842387156531567,
+      "mean_imbalance_before_recourse": 0.047377290161717524
+    },
+    {
+      "seed": 2038336559,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10885738602739403,
+      "mean_imbalance_before_recourse": 0.034265734722101794
+    },
+    {
+      "seed": 2088821549,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.09725284362763054,
+      "mean_imbalance_before_recourse": 0.03321296768134819
+    },
+    {
+      "seed": 1130803845,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17596357105295546,
+      "mean_imbalance_before_recourse": 0.04706961718245143
+    },
+    {
+      "seed": 469276501,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1849656036323175,
+      "mean_imbalance_before_recourse": 0.04388173293581249
+    },
+    {
+      "seed": 957907516,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10298185134443782,
+      "mean_imbalance_before_recourse": 0.04426594717024995
+    },
+    {
+      "seed": 1008778068,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10047718454854904,
+      "mean_imbalance_before_recourse": 0.043529210843439914
+    },
+    {
+      "seed": 448214394,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18741042723770773,
+      "mean_imbalance_before_recourse": 0.04757239720370071
+    },
+    {
+      "seed": 1690499580,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.15492546403242136,
+      "mean_imbalance_before_recourse": 0.039687416013597605
+    },
+    {
+      "seed": 1115553753,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11170968338169773,
+      "mean_imbalance_before_recourse": 0.042039653334147796
+    },
+    {
+      "seed": 2083318911,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16762517440497504,
+      "mean_imbalance_before_recourse": 0.04312571903457325
+    },
+    {
+      "seed": 438578667,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10330033636752312,
+      "mean_imbalance_before_recourse": 0.032606871297488786
+    },
+    {
+      "seed": 1630485807,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2592905148712479,
+      "mean_imbalance_before_recourse": 0.053091949588722286
+    },
+    {
+      "seed": 2061376878,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21749584732115457,
+      "mean_imbalance_before_recourse": 0.05442134151525465
+    },
+    {
+      "seed": 2004446522,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.15929217625715308,
+      "mean_imbalance_before_recourse": 0.050248204873800384
+    },
+    {
+      "seed": 1606208402,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1255286912628204,
+      "mean_imbalance_before_recourse": 0.047125142012272164
+    },
+    {
+      "seed": 950943731,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.07747163935295198,
+      "mean_imbalance_before_recourse": 0.030741699801831595
+    },
+    {
+      "seed": 737671363,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18789291551883158,
+      "mean_imbalance_before_recourse": 0.04962035843225127
+    },
+    {
+      "seed": 2094811140,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21431679481174148,
+      "mean_imbalance_before_recourse": 0.05556891656660192
+    },
+    {
+      "seed": 571188442,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11528060314237143,
+      "mean_imbalance_before_recourse": 0.0384718551361778
+    },
+    {
+      "seed": 625707874,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.26325698939820397,
+      "mean_imbalance_before_recourse": 0.04685231308339014
+    },
+    {
+      "seed": 195283843,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1804116330426484,
+      "mean_imbalance_before_recourse": 0.05170203364570505
+    },
+    {
+      "seed": 1221872230,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.07591875085626887,
+      "mean_imbalance_before_recourse": 0.026674627453440364
+    },
+    {
+      "seed": 820263430,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12461430657581918,
+      "mean_imbalance_before_recourse": 0.04879746476096367
+    },
+    {
+      "seed": 823546455,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2270660847039534,
+      "mean_imbalance_before_recourse": 0.061255039166944004
+    },
+    {
+      "seed": 736482534,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11545081826791925,
+      "mean_imbalance_before_recourse": 0.04386651544262771
+    },
+    {
+      "seed": 364298317,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21127961410149076,
+      "mean_imbalance_before_recourse": 0.045442931807314214
+    },
+    {
+      "seed": 661626539,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.11989977933473739,
+      "mean_imbalance_before_recourse": 0.03941842311476721
+    },
+    {
+      "seed": 778568156,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.10535640959433756,
+      "mean_imbalance_before_recourse": 0.04031408987202953
+    },
+    {
+      "seed": 126894892,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.09781525874739794,
+      "mean_imbalance_before_recourse": 0.038890442118158584
+    },
+    {
+      "seed": 1715442291,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12509330476480995,
+      "mean_imbalance_before_recourse": 0.042890308921175437
+    },
+    {
+      "seed": 1742191719,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18146451085337656,
+      "mean_imbalance_before_recourse": 0.05424542548572836
+    },
+    {
+      "seed": 1197406514,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.20283390169606186,
+      "mean_imbalance_before_recourse": 0.05271783434262944
+    },
+    {
+      "seed": 1114689782,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18312813800489236,
+      "mean_imbalance_before_recourse": 0.04155274109960241
+    },
+    {
+      "seed": 1984057375,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14196968636338347,
+      "mean_imbalance_before_recourse": 0.04817210318817991
+    },
+    {
+      "seed": 397452594,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12572019809902057,
+      "mean_imbalance_before_recourse": 0.045693007426220705
+    },
+    {
+      "seed": 1355144379,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.13168603786761013,
+      "mean_imbalance_before_recourse": 0.045465215201328686
+    },
+    {
+      "seed": 711324471,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.12169233044942418,
+      "mean_imbalance_before_recourse": 0.04944042985476783
+    }
+  ],
+  "2": [
+    {
+      "seed": 525580556,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.15396577645572407,
+      "mean_imbalance_before_recourse": 0.06277697209029083
+    },
+    {
+      "seed": 1413223912,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21848275868886513,
+      "mean_imbalance_before_recourse": 0.06093649648780866
+    },
+    {
+      "seed": 937471758,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2267934409046104,
+      "mean_imbalance_before_recourse": 0.052143899116553906
+    },
+    {
+      "seed": 1478773944,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3033110480908334,
+      "mean_imbalance_before_recourse": 0.08632640186241593
+    },
+    {
+      "seed": 329339585,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.23336936843165113,
+      "mean_imbalance_before_recourse": 0.0694692093943587
+    },
+    {
+      "seed": 1522905674,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.20674925733777005,
+      "mean_imbalance_before_recourse": 0.06380729314142845
+    },
+    {
+      "seed": 381377162,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14724036583117117,
+      "mean_imbalance_before_recourse": 0.06414641763438007
+    },
+    {
+      "seed": 1634025096,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19364271978543623,
+      "mean_imbalance_before_recourse": 0.05450566458031303
+    },
+    {
+      "seed": 2130259017,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18707927669131008,
+      "mean_imbalance_before_recourse": 0.06096567449995549
+    },
+    {
+      "seed": 927263433,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.23109809054538033,
+      "mean_imbalance_before_recourse": 0.08366669641739873
+    },
+    {
+      "seed": 97002773,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.28391071312632876,
+      "mean_imbalance_before_recourse": 0.061151353106991185
+    },
+    {
+      "seed": 193884123,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.27864714275458713,
+      "mean_imbalance_before_recourse": 0.08509976039925621
+    },
+    {
+      "seed": 791874740,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2150277125493627,
+      "mean_imbalance_before_recourse": 0.07840495199449235
+    },
+    {
+      "seed": 50777910,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3275427733311904,
+      "mean_imbalance_before_recourse": 0.08981463527813456
+    },
+    {
+      "seed": 1099239387,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.36009013596855555,
+      "mean_imbalance_before_recourse": 0.08641790186137899
+    },
+    {
+      "seed": 314652385,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2906877820715217,
+      "mean_imbalance_before_recourse": 0.08272580419734592
+    },
+    {
+      "seed": 1566306802,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.22950066808007552,
+      "mean_imbalance_before_recourse": 0.08809112937927767
+    },
+    {
+      "seed": 951881851,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.14378123233966056,
+      "mean_imbalance_before_recourse": 0.059206264070770266
+    },
+    {
+      "seed": 266618779,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2317513287020243,
+      "mean_imbalance_before_recourse": 0.07914938405488194
+    },
+    {
+      "seed": 201132421,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.28305818242049385,
+      "mean_imbalance_before_recourse": 0.08460365281588333
+    },
+    {
+      "seed": 112844451,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16867456542872405,
+      "mean_imbalance_before_recourse": 0.0653601121310098
+    },
+    {
+      "seed": 1969171815,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3799663769094308,
+      "mean_imbalance_before_recourse": 0.11028914274722908
+    },
+    {
+      "seed": 18196814,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.20618530263343438,
+      "mean_imbalance_before_recourse": 0.07126061381617227
+    },
+    {
+      "seed": 1935624156,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19881082421414398,
+      "mean_imbalance_before_recourse": 0.08068061371050463
+    },
+    {
+      "seed": 520373530,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.25566139217140726,
+      "mean_imbalance_before_recourse": 0.06214003453091715
+    },
+    {
+      "seed": 862528572,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.20776531551586386,
+      "mean_imbalance_before_recourse": 0.06852432042088198
+    },
+    {
+      "seed": 465736466,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2406515105603444,
+      "mean_imbalance_before_recourse": 0.06916174207982818
+    },
+    {
+      "seed": 1968250839,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1448403720945728,
+      "mean_imbalance_before_recourse": 0.05266493137912223
+    },
+    {
+      "seed": 1520120964,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2597585272533447,
+      "mean_imbalance_before_recourse": 0.06272912180348682
+    },
+    {
+      "seed": 1394838881,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2135421395244257,
+      "mean_imbalance_before_recourse": 0.07543169052440166
+    },
+    {
+      "seed": 1571833530,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.29456204433701805,
+      "mean_imbalance_before_recourse": 0.10146745344078056
+    },
+    {
+      "seed": 226103686,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1739178801995409,
+      "mean_imbalance_before_recourse": 0.061405143508040515
+    },
+    {
+      "seed": 539338752,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2677903942234954,
+      "mean_imbalance_before_recourse": 0.06383942189399826
+    },
+    {
+      "seed": 404965218,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17478129355556438,
+      "mean_imbalance_before_recourse": 0.0652814357064827
+    },
+    {
+      "seed": 1077465657,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17881198065816784,
+      "mean_imbalance_before_recourse": 0.0820035074336908
+    },
+    {
+      "seed": 1173910396,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.24776862835183056,
+      "mean_imbalance_before_recourse": 0.07446979940389639
+    },
+    {
+      "seed": 1249046352,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.24935985483966405,
+      "mean_imbalance_before_recourse": 0.08135416132719442
+    },
+    {
+      "seed": 679984407,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.22341897318938964,
+      "mean_imbalance_before_recourse": 0.06942057001706904
+    },
+    {
+      "seed": 956603698,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3639993787946816,
+      "mean_imbalance_before_recourse": 0.10123059443925929
+    },
+    {
+      "seed": 1022006324,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1899416287447946,
+      "mean_imbalance_before_recourse": 0.0686518398721453
+    },
+    {
+      "seed": 2072416368,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18741662406463577,
+      "mean_imbalance_before_recourse": 0.06308090917769159
+    },
+    {
+      "seed": 762018045,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.29312999136843265,
+      "mean_imbalance_before_recourse": 0.08150218875137444
+    },
+    {
+      "seed": 1257913648,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.27731463771885534,
+      "mean_imbalance_before_recourse": 0.07546408506472758
+    },
+    {
+      "seed": 1388188721,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.24741141797901167,
+      "mean_imbalance_before_recourse": 0.061149242252074014
+    },
+    {
+      "seed": 1195350557,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2284317589592737,
+      "mean_imbalance_before_recourse": 0.07459595534118311
+    },
+    {
+      "seed": 1078344148,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17607900507808516,
+      "mean_imbalance_before_recourse": 0.06263361222580205
+    },
+    {
+      "seed": 1314448860,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.24629981469192552,
+      "mean_imbalance_before_recourse": 0.06156970647833892
+    },
+    {
+      "seed": 812502006,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1453492167456787,
+      "mean_imbalance_before_recourse": 0.04887001429230689
+    },
+    {
+      "seed": 1565686554,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21408691216136244,
+      "mean_imbalance_before_recourse": 0.07727312797948309
+    },
+    {
+      "seed": 567750439,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19356552812201366,
+      "mean_imbalance_before_recourse": 0.0869799624102708
+    },
+    {
+      "seed": 1355844173,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2561728763939477,
+      "mean_imbalance_before_recourse": 0.062053545329186215
+    },
+    {
+      "seed": 390745063,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.18525603301082594,
+      "mean_imbalance_before_recourse": 0.0718940579026511
+    },
+    {
+      "seed": 2026088989,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.30757092962607,
+      "mean_imbalance_before_recourse": 0.09493596694340702
+    },
+    {
+      "seed": 1849433307,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.39149609344014946,
+      "mean_imbalance_before_recourse": 0.09276594531890292
+    },
+    {
+      "seed": 1498857016,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.30177664908607893,
+      "mean_imbalance_before_recourse": 0.07072306544492502
+    },
+    {
+      "seed": 1978290722,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3807969049218225,
+      "mean_imbalance_before_recourse": 0.09197677327944818
+    },
+    {
+      "seed": 799488443,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.321912835796869,
+      "mean_imbalance_before_recourse": 0.09357842993214172
+    },
+    {
+      "seed": 348512531,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1502722247092887,
+      "mean_imbalance_before_recourse": 0.05955670467547881
+    },
+    {
+      "seed": 1625295291,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3419476001520425,
+      "mean_imbalance_before_recourse": 0.061545410945150626
+    },
+    {
+      "seed": 1102765458,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21173227635589376,
+      "mean_imbalance_before_recourse": 0.06754996049410808
+    },
+    {
+      "seed": 2131499798,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1910698559868922,
+      "mean_imbalance_before_recourse": 0.054102546173166836
+    },
+    {
+      "seed": 169697326,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3750367985724208,
+      "mean_imbalance_before_recourse": 0.0667973672142932
+    },
+    {
+      "seed": 1713885233,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2495999934527735,
+      "mean_imbalance_before_recourse": 0.08046961222811086
+    },
+    {
+      "seed": 325490573,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3108733964312669,
+      "mean_imbalance_before_recourse": 0.07881301534022463
+    },
+    {
+      "seed": 986692266,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2843485541276216,
+      "mean_imbalance_before_recourse": 0.08075875272433328
+    },
+    {
+      "seed": 733067150,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1475064492719529,
+      "mean_imbalance_before_recourse": 0.04248284264246802
+    },
+    {
+      "seed": 1174285287,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2825838004573771,
+      "mean_imbalance_before_recourse": 0.08745323261223391
+    },
+    {
+      "seed": 1668409633,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.40660163361741075,
+      "mean_imbalance_before_recourse": 0.1018281253952348
+    },
+    {
+      "seed": 1350574624,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19769270644956194,
+      "mean_imbalance_before_recourse": 0.06995088205602808
+    },
+    {
+      "seed": 1013183962,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.21372969488245075,
+      "mean_imbalance_before_recourse": 0.07626374655223657
+    },
+    {
+      "seed": 1475550227,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16419014584220415,
+      "mean_imbalance_before_recourse": 0.05679251128133204
+    },
+    {
+      "seed": 734586085,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2988496923584445,
+      "mean_imbalance_before_recourse": 0.08763763118253946
+    },
+    {
+      "seed": 1552508330,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1382757167008859,
+      "mean_imbalance_before_recourse": 0.06205840299165446
+    },
+    {
+      "seed": 1977917070,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.4537853265958276,
+      "mean_imbalance_before_recourse": 0.0805716538689102
+    },
+    {
+      "seed": 1671504664,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.15438169458584827,
+      "mean_imbalance_before_recourse": 0.07646258235448895
+    },
+    {
+      "seed": 1757534157,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17306344852588307,
+      "mean_imbalance_before_recourse": 0.06255444316431973
+    },
+    {
+      "seed": 382810427,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.31830053721382834,
+      "mean_imbalance_before_recourse": 0.07714414490143687
+    },
+    {
+      "seed": 811886611,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.24485739194898182,
+      "mean_imbalance_before_recourse": 0.0804652580653281
+    },
+    {
+      "seed": 152566836,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19085174062424803,
+      "mean_imbalance_before_recourse": 0.06020352456653825
+    },
+    {
+      "seed": 857477278,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1825725800614708,
+      "mean_imbalance_before_recourse": 0.059023129015416516
+    },
+    {
+      "seed": 1092944927,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3186354096040991,
+      "mean_imbalance_before_recourse": 0.08553133620210453
+    },
+    {
+      "seed": 717227341,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.5423062707739938,
+      "mean_imbalance_before_recourse": 0.0842115089099309
+    },
+    {
+      "seed": 987006674,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.22802955499969824,
+      "mean_imbalance_before_recourse": 0.07768252814430245
+    },
+    {
+      "seed": 1116423991,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.29336747533261054,
+      "mean_imbalance_before_recourse": 0.06288329165446255
+    },
+    {
+      "seed": 1835911004,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19795023551887825,
+      "mean_imbalance_before_recourse": 0.07292422014882244
+    },
+    {
+      "seed": 48982690,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.39938420293530363,
+      "mean_imbalance_before_recourse": 0.08410021163718125
+    },
+    {
+      "seed": 1248993423,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.29687999342162863,
+      "mean_imbalance_before_recourse": 0.07556710281881274
+    },
+    {
+      "seed": 224270540,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1695122881932951,
+      "mean_imbalance_before_recourse": 0.06487031585355696
+    },
+    {
+      "seed": 904192226,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.1600366339442587,
+      "mean_imbalance_before_recourse": 0.04803977769314283
+    },
+    {
+      "seed": 1528928398,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.16375118884428197,
+      "mean_imbalance_before_recourse": 0.0626806199429537
+    },
+    {
+      "seed": 953034853,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19355211960091268,
+      "mean_imbalance_before_recourse": 0.061754656573073274
+    },
+    {
+      "seed": 152865818,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.27387677133678867,
+      "mean_imbalance_before_recourse": 0.07686714910172972
+    },
+    {
+      "seed": 1942199572,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3995126361974477,
+      "mean_imbalance_before_recourse": 0.08479445860734318
+    },
+    {
+      "seed": 545251596,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.22922882592328175,
+      "mean_imbalance_before_recourse": 0.08015808711762645
+    },
+    {
+      "seed": 1879065205,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.2189099524669471,
+      "mean_imbalance_before_recourse": 0.06902582912437873
+    },
+    {
+      "seed": 2093492517,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.34766127835385463,
+      "mean_imbalance_before_recourse": 0.08953176270985684
+    },
+    {
+      "seed": 271425494,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3119997787248665,
+      "mean_imbalance_before_recourse": 0.07485220738454006
+    },
+    {
+      "seed": 321584411,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.3304920423099782,
+      "mean_imbalance_before_recourse": 0.09511779285311754
+    },
+    {
+      "seed": 210332870,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.19388676768363888,
+      "mean_imbalance_before_recourse": 0.07100954900004891
+    },
+    {
+      "seed": 1183177880,
+      "total_cost": 953.63543729961,
+      "all_feasible": true,
+      "max_imbalance_before_recourse": 0.17182098423974157,
+      "mean_imbalance_before_recourse": 0.07406621618034445
+    }
+  ]
+}
