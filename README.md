@@ -13,9 +13,9 @@ Python implementation of the economic load dispatch (ELD) and model predictive c
 
 ## Main findings
 
-1. With 30 seeded runs, the three metaheuristics differ by a few cents per hour. The ranking is statistically detectable (Friedman test) but practically negligible, and it depends on giving each method the same evaluation budget.
+1. With 30 seeded runs per method, the three metaheuristics differ by less than one cent per hour (under $0.20 per day). The ranking is statistically detectable (Friedman test) but practically negligible. Under the original settings cuckoo search used about 40% fewer function evaluations than PSO and GWO; equalizing the budget leaves the ranking unchanged.
 2. The cost gap originally attributed to MPC came from the stochastic solver running inside it. With SLSQP inside the MPC loop, MPC reproduces the static optimum exactly ($953.635/day for the dispatchable units), because this system has no coupling between hours (no ramp limits, storage state or start-up costs), so the horizon problem separates in time.
-3. Using a large penalty term as an economic cost of forecast error overstates its impact; a physical-recourse formulation gives the correct picture for this system.
+3. Treating the constraint-penalty term as an economic cost of forecast error inflates the daily cost substantially. With a physical-recourse formulation, where the generators re-balance after the true demand is known, forecast error adds no extra cost for this system, again because nothing links one hour to the next.
 
 ## Running
 
