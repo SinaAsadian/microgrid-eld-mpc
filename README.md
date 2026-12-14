@@ -1,21 +1,34 @@
-# Economic Dispatch and MPC of an Islanded Microgrid — Reproducible Python Implementation
+# Evaluation Choices in Metaheuristic Economic Dispatch and Predictive Control — Code and Data
 
-Python implementation of the economic load dispatch (ELD) and model predictive control (MPC) study from my MSc thesis at Politecnico di Milano (*Economic Dispatch and Sensitivity Analysis of an Islanded Microgrid using Metaheuristic Optimization and Model Predictive Control*, 2025). The original study was done in MATLAB; this repository re-implements it in Python and re-examines its conclusions under a pre-specified experimental protocol.
+Code, data, seeds and results for the paper *How Evaluation Choices Shape Conclusions in Metaheuristic Economic Dispatch and Predictive Control: Evidence from Three Benchmark Cases* (S. Asadian). The study started from my MSc thesis at Politecnico di Milano (*Economic Dispatch and Sensitivity Analysis of an Islanded Microgrid using Metaheuristic Optimization and Model Predictive Control*, 2025), originally done in MATLAB and re-implemented here in Python, and extends it to two harder benchmark cases.
 
-## What the code does
+## Test cases
 
-- **System model** (`src/model.py`, `src/data.py`): 24-hour islanded microgrid with dispatchable generators (quadratic cost curves, operating limits), PV, wind and a battery, with an hourly power-balance constraint.
-- **Optimizers** (`src/algorithms/`): particle swarm optimization (PSO), grey wolf optimizer (GWO) and cuckoo search (CSA), plus a gradient-based SLSQP reference (SciPy).
-- **MPC** (`src/mpc*.py`): receding-horizon dispatch with PSO or SLSQP as the internal solver, perfect-foresight and forecast-error variants, and a physical-recourse formulation.
-- **Experiments** (`experiments/`): static ELD, MPC, confirmatory runs (N = 30 seeded runs per method, master seed 20260812), equal-evaluation-budget comparison, forecast-error scenarios and an MPC solver comparison.
-- **Statistics** (`analysis/`): Friedman test, Kendall's W, confidence intervals and power analysis.
-- **Validation** (`validation/`): independent checks of sign conventions, cost components, algorithm behaviour and vectorization.
+| Case | System | Problem class | Exact reference |
+|:--|:--|:--|:--|
+| A | Islanded microgrid of the thesis (3 units, PV, wind, fixed battery) | Separable, convex | SLSQP / merit order |
+| B | Ten-unit dynamic economic dispatch with ramp limits and a battery (assumed parameters) | Convex QP | CVXPY + Clarabel |
+| C | Ten-unit dynamic economic dispatch with valve-point effects | Non-convex | Best known $1,016,311 (Pan, Jian & Yang, arXiv:1703.03685) |
+
+The ten-unit data are taken from the CEC 2011 benchmark code and validated by re-evaluating the published optimal schedule (`validation/08_ded10_data_check.py`).
+
+## Repository layout
+
+- `src/` — Case A model, MPC variants and data (`model.py`, `data.py`, `mpc*.py`); Case B/C model, exact MPC, PSO-based MPC, repair operator and the gap decomposition (`src/ded/`).
+- `src/algorithms/` — PSO, GWO (thesis variant), GWO-elitist (reference formulation), GWO with Lamarckian repair, cuckoo search, L-SHADE (own implementation following Tanabe & Fukunaga 2014) and a CMA-ES wrapper around `pycma` with IPOP restarts.
+- `experiments/` — `01`–`08`: Case A (static dispatch, MPC, confirmatory protocol with master seed 20260812, equal-budget comparison, forecast error, MPC solver comparison); `B1`–`B3`: Case B horizon sweep, MPC solver comparison and forecast error; `C1`–`C3`: Case C thesis algorithms, modern optimizers, Lamarckian repair; `D1`–`D5`: gap decomposition under perfect foresight and forecast error, terminal-condition and re-dispatch sensitivity analyses, additional window solvers.
+- `analysis/` — statistics (Friedman/Kendall W/Wilcoxon for Case A; Kruskal–Wallis, Holm-corrected Mann–Whitney and Vargha–Delaney A12 for Case C; t-based confidence intervals and the order-dependent and Shapley decompositions for Case B).
+- `validation/` — independent checks (sign conventions, cost components, algorithm behaviour, vectorization, recourse model, historical totals, ten-unit data, Case A merit order, modern optimizers on sphere/Rastrigin).
+- `results/` — all result files, including per-run seeds; `*_partial.jsonl` files are the incremental logs from which the JSON summaries are built.
+- `figures_generation/` — scripts for all figures (written to `figures_output/`).
 
 ## Main findings
 
-1. With 30 seeded runs per method, the three metaheuristics differ by less than one cent per hour (under $0.20 per day). The ranking is statistically detectable (Friedman test) but practically negligible. Under the original settings cuckoo search used about 40% fewer function evaluations than PSO and GWO; equalizing the budget leaves the ranking unchanged.
-2. The cost gap originally attributed to MPC came from the stochastic solver running inside it. With SLSQP inside the MPC loop, MPC reproduces the static optimum exactly ($953.635/day for the dispatchable units), because this system has no coupling between hours (no ramp limits, storage state or start-up costs), so the horizon problem separates in time.
-3. Treating the constraint-penalty term as an economic cost of forecast error inflates the daily cost substantially. With a physical-recourse formulation, where the generators re-balance after the true demand is known, forecast error adds no extra cost for this system, again because nothing links one hour to the next.
+1. **Runs and budgets.** Significance of algorithm differences depended on the number of runs and on budget parity; equalizing evaluation budgets removed the GWO–PSO difference in both Case A and Case C.
+2. **Solver inside MPC.** In Case A the whole apparent MPC premium came from the PSO solver. In Case B the solver gap of PSO-based MPC was 13–25 (repair) or 80–210 (penalty) times the genuine horizon gap and reversed the ranking of horizons; the reversal persisted with 1,000 PSO iterations and with CMA-ES as window solver (solver gap still 4–41 times the horizon gap).
+3. **Forecast error.** Under forecast error the split between information and solver effects depends on the order of evaluation; with a battery the solver term was the largest component in either order.
+4. **Constraint handling.** Penalty-only handling gave no feasible schedule in Case C and reversed the algorithm ranking.
+5. **Modern optimizers.** CMA-ES and L-SHADE (initial population 100) were the best algorithms in Case C, about 1.6–1.7% above the best known cost; L-SHADE with its default initial population (18D) was no better than GWO.
 
 ## Running
 
@@ -24,6 +37,12 @@ pip install -r requirements.txt
 python validation/03_component_checks.py      # quick sanity checks
 python experiments/01_static_eld.py           # static dispatch, all methods
 python experiments/08_mpc_solver_comparison.py
+python validation/08_ded10_data_check.py      # ten-unit data against the published optimum
+python experiments/B1_horizon_sweep.py        # Case B, exact MPC
+python experiments/C1_ded_vpe.py              # Case C (long run)
+python analysis/C2_modern_statistics.py
+python analysis/D_decomposition_statistics.py
+python figures_generation/04_gen_figures_cases_B_C.py
 python figures_generation/01_gen_figures_2_3_4.py   # figures are written to figures_output/
 ```
 
@@ -31,7 +50,9 @@ Scripts resolve paths from their own location and can be run from the repository
 
 ## Data source
 
-System data follow Bhoye & Purohit (2016), *IEEE SCEECS*, doi:10.1109/SCEECS.2016.7509294, as used in the thesis.
+Case A: system data follow Bhoye et al. (2016), *IEEE SCEECS*, doi:10.1109/SCEECS.2016.7509294, as used in the thesis. Cases B and C: ten-unit system of Attaviriyanupap et al. (2002), *IEEE Trans. Power Syst.* 17, 411–416, as distributed in the CEC 2011 benchmark suite; the battery of Case B is an assumption of this study.
+
+Tested with Python 3.13, NumPy 2.5, SciPy 1.18, CVXPY 1.9 (Clarabel 0.11) and pycma 4.6.0.
 
 ## License
 

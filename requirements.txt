@@ -1,5 +1,8 @@
-numpy==2.4.4
-scipy==1.17.1
-pandas==3.0.2
-statsmodels==0.14.6
+numpy>=2.4
+scipy>=1.17
+pandas>=3.0
+statsmodels>=0.14
 matplotlib>=3.9
+cvxpy>=1.9
+clarabel>=0.11
+cma==4.6.0
