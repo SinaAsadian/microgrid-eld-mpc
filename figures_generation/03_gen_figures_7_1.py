@@ -5,7 +5,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np, json
 
-plt.rcParams.update({'font.size': 10, 'figure.dpi': 150})
+plt.rcParams.update({'font.size': 10, 'figure.dpi': 150, 'savefig.dpi': 300})
 OUT = os.path.join(PROJECT_ROOT, 'figures_output')
 os.makedirs(OUT, exist_ok=True)
 
@@ -32,11 +32,8 @@ ax.axhline(baseline['mean'], color='black', linestyle='--', linewidth=1,
            label=f"Perfect-foresight MPC baseline (${baseline['mean']:.2f})")
 ax.set_xticks(positions)
 ax.set_xticklabels(['Penalty\nLevel 1', 'Penalty\nLevel 2', 'Recourse\nLevel 1', 'Recourse\nLevel 2'])
-ax.set_ylabel('Total 24h realized cost ($)')
-ax.set_title('Fig. 7 — Numerical-Penalty Sensitivity Experiment vs.\nCorrected Physical-Recourse result (n=100 draws/level)')
+ax.set_ylabel('Realized 24-hour cost ($)')
 ax.legend(fontsize=8)
-ax.text(0.02, 0.98, 'Penalty results: NOT an economic finding\n(see Numerical-Penalty Sensitivity Experiment label)',
-        transform=ax.transAxes, fontsize=7, va='top', style='italic', color='#883333')
 plt.tight_layout()
 plt.savefig(f'{OUT}/fig7_penalty_vs_recourse.png')
 plt.close()
@@ -46,10 +43,10 @@ print("Figure 7 done")
 fig, ax = plt.subplots(figsize=(7,4.5))
 ax.axis('off')
 boxes = {
-    'Load\n(Table 3.2)': (0.05, 0.6, 0.18, 0.15),
-    'Solar PV\n(Table 3.3)': (0.05, 0.4, 0.18, 0.15),
-    'Wind\n(Table 3.4)': (0.05, 0.2, 0.18, 0.15),
-    'Battery\n(fixed schedule,\nTable 3.5)': (0.05, 0.0, 0.18, 0.15),
+    'Load': (0.05, 0.6, 0.18, 0.15),
+    'Solar PV': (0.05, 0.4, 0.18, 0.15),
+    'Wind': (0.05, 0.2, 0.18, 0.15),
+    'Battery\n(fixed schedule)': (0.05, 0.0, 0.18, 0.15),
     'Net demand\nD(t)': (0.38, 0.35, 0.2, 0.25),
     'CHP (P1)': (0.72, 0.7, 0.2, 0.13),
     'Diesel (P2)': (0.72, 0.45, 0.2, 0.13),
@@ -58,7 +55,7 @@ boxes = {
 for label,(x,y,w,h) in boxes.items():
     ax.add_patch(plt.Rectangle((x,y), w, h, fill=True, facecolor='#DDEEFF', edgecolor='black'))
     ax.text(x+w/2, y+h/2, label, ha='center', va='center', fontsize=8)
-for src in ['Load\n(Table 3.2)','Solar PV\n(Table 3.3)','Wind\n(Table 3.4)','Battery\n(fixed schedule,\nTable 3.5)']:
+for src in ['Load','Solar PV','Wind','Battery\n(fixed schedule)']:
     sx,sy,sw,sh = boxes[src]
     tx,ty,tw,th = boxes['Net demand\nD(t)']
     ax.annotate('', xy=(tx, ty+th/2), xytext=(sx+sw, sy+sh/2),
@@ -68,8 +65,6 @@ for dst in ['CHP (P1)','Diesel (P2)','Gas (P3)']:
     dx,dy,dw,dh = boxes[dst]
     ax.annotate('', xy=(dx, dy+dh/2), xytext=(tx+tw, ty+th/2),
                 arrowprops=dict(arrowstyle='->', color='black'))
-ax.text(0.5, 0.95, 'Fig. 1 — Reconstructed islanded microgrid: exogenous load/renewables/battery\ndetermine net demand D(t), met each hour by three dispatchable thermal units',
-        ha='center', fontsize=9)
 ax.set_xlim(0,1); ax.set_ylim(-0.05,1)
 plt.tight_layout()
 plt.savefig(f'{OUT}/fig1_system_schematic.png')

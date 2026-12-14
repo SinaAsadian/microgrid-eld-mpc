@@ -12,7 +12,7 @@ from src.algorithms.csa import csa
 from src.mpc import mpc_dispatch
 from src.mpc_recourse import _slsqp_recourse
 
-plt.rcParams.update({'font.size': 10, 'figure.dpi': 150})
+plt.rcParams.update({'font.size': 10, 'figure.dpi': 150, 'savefig.dpi': 300})
 OUT = os.path.join(PROJECT_ROOT, 'figures_output')
 os.makedirs(OUT, exist_ok=True)
 
@@ -28,8 +28,7 @@ ax.plot(info_g['history'], label='GWO', color='#6699CC')
 ax.plot(info_p['history'], label='PSO', color='#66CC99')
 ax.plot(info_c['history'], label='CSA', color='#CC6666')
 ax.set_xlabel('Iteration')
-ax.set_ylabel('Best fitness (hour 1, illustrative single run)')
-ax.set_title('Fig. 5 — Representative convergence behavior\n(single seeded run per algorithm, hour 1; not a statistical claim)')
+ax.set_ylabel('Best penalized cost ($/h)')
 ax.legend()
 plt.tight_layout()
 plt.savefig(f'{OUT}/fig5_convergence.png')
@@ -49,7 +48,7 @@ bottom = np.zeros(24)
 for i,(lab,col) in enumerate(zip(labels,colors)):
     axes[0].bar(hours, static_dispatch[:,i], bottom=bottom, label=lab, color=col)
     bottom += static_dispatch[:,i]
-axes[0].set_title('Static optimal dispatch (SLSQP reference, deterministic)')
+axes[0].set_title('Static optimum (SLSQP)', fontsize=10)
 axes[0].set_ylabel('MW')
 axes[0].legend(fontsize=8, loc='upper right')
 
@@ -57,9 +56,8 @@ bottom = np.zeros(24)
 for i,(lab,col) in enumerate(zip(labels,colors)):
     axes[1].bar(hours, mpc_disp[:,i], bottom=bottom, label=lab, color=col)
     bottom += mpc_disp[:,i]
-axes[1].set_title('MPC dispatch, perfect foresight (representative seeded run)')
+axes[1].set_title('MPC with PSO, perfect foresight (one run)', fontsize=10)
 axes[1].set_ylabel('MW'); axes[1].set_xlabel('Hour')
-fig.suptitle('Fig. 6 — Static vs. perfect-foresight MPC dispatch profiles', y=1.00)
 plt.tight_layout()
 plt.savefig(f'{OUT}/fig6_dispatch_profiles.png')
 plt.close()
