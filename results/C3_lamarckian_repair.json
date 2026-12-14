@@ -1,0 +1,310 @@
+{
+ "GWO": [
+  {
+   "seed": 1126126351,
+   "cost": 1050369.7674270188,
+   "feasible": true
+  },
+  {
+   "seed": 616069561,
+   "cost": 1050584.4680970716,
+   "feasible": true
+  },
+  {
+   "seed": 951123942,
+   "cost": 1049221.0308259246,
+   "feasible": true
+  },
+  {
+   "seed": 421396399,
+   "cost": 1050310.9406536375,
+   "feasible": true
+  },
+  {
+   "seed": 2051615814,
+   "cost": 1048098.4377256348,
+   "feasible": true
+  },
+  {
+   "seed": 205107927,
+   "cost": 1048522.5584215134,
+   "feasible": true
+  },
+  {
+   "seed": 444333268,
+   "cost": 1049537.2922945088,
+   "feasible": true
+  },
+  {
+   "seed": 2610861844,
+   "cost": 1049094.8290334523,
+   "feasible": true
+  },
+  {
+   "seed": 469917485,
+   "cost": 1047124.8218047789,
+   "feasible": true
+  },
+  {
+   "seed": 2431187038,
+   "cost": 1048938.330243642,
+   "feasible": true
+  },
+  {
+   "seed": 2705403604,
+   "cost": 1051041.4696641725,
+   "feasible": true
+  },
+  {
+   "seed": 2791972033,
+   "cost": 1050916.7153562088,
+   "feasible": true
+  },
+  {
+   "seed": 2095170087,
+   "cost": 1048076.0624138641,
+   "feasible": true
+  },
+  {
+   "seed": 1257244460,
+   "cost": 1050255.776167714,
+   "feasible": true
+  },
+  {
+   "seed": 4038424039,
+   "cost": 1050499.0853485651,
+   "feasible": true
+  },
+  {
+   "seed": 3334253327,
+   "cost": 1049630.3014457203,
+   "feasible": true
+  },
+  {
+   "seed": 673828217,
+   "cost": 1049971.9154534598,
+   "feasible": true
+  },
+  {
+   "seed": 1774906662,
+   "cost": 1048681.8465192344,
+   "feasible": true
+  },
+  {
+   "seed": 2215881214,
+   "cost": 1048235.405667092,
+   "feasible": true
+  },
+  {
+   "seed": 3977768298,
+   "cost": 1049480.1301524222,
+   "feasible": true
+  },
+  {
+   "seed": 2501193939,
+   "cost": 1048715.8872221608,
+   "feasible": true
+  },
+  {
+   "seed": 4151568221,
+   "cost": 1048374.6662452784,
+   "feasible": true
+  },
+  {
+   "seed": 3527960699,
+   "cost": 1050101.420683002,
+   "feasible": true
+  },
+  {
+   "seed": 3241321277,
+   "cost": 1049114.5634687399,
+   "feasible": true
+  },
+  {
+   "seed": 2953988135,
+   "cost": 1048120.1460047761,
+   "feasible": true
+  },
+  {
+   "seed": 3356308482,
+   "cost": 1048037.240104164,
+   "feasible": true
+  },
+  {
+   "seed": 4231615767,
+   "cost": 1050992.1744022744,
+   "feasible": true
+  },
+  {
+   "seed": 1976411972,
+   "cost": 1049415.9968708588,
+   "feasible": true
+  },
+  {
+   "seed": 2426403991,
+   "cost": 1049579.6424888878,
+   "feasible": true
+  },
+  {
+   "seed": 2562082737,
+   "cost": 1049896.5005814107,
+   "feasible": true
+  }
+ ],
+ "GWO-elitist": [
+  {
+   "seed": 2406343494,
+   "cost": 1059574.2266197798,
+   "feasible": true
+  },
+  {
+   "seed": 2007717686,
+   "cost": 1059419.4578810465,
+   "feasible": true
+  },
+  {
+   "seed": 1622304674,
+   "cost": 1050358.0665464108,
+   "feasible": true
+  },
+  {
+   "seed": 3337370473,
+   "cost": 1058482.253721044,
+   "feasible": true
+  },
+  {
+   "seed": 179807975,
+   "cost": 1061511.4687632783,
+   "feasible": true
+  },
+  {
+   "seed": 1748797216,
+   "cost": 1046471.9869555761,
+   "feasible": true
+  },
+  {
+   "seed": 2346584532,
+   "cost": 1053301.8935046133,
+   "feasible": true
+  },
+  {
+   "seed": 536348959,
+   "cost": 1059746.193577656,
+   "feasible": true
+  },
+  {
+   "seed": 4281110103,
+   "cost": 1045799.0613153437,
+   "feasible": true
+  },
+  {
+   "seed": 4267288597,
+   "cost": 1060546.1244368355,
+   "feasible": true
+  },
+  {
+   "seed": 2476704278,
+   "cost": 1060664.901264883,
+   "feasible": true
+  },
+  {
+   "seed": 2444129993,
+   "cost": 1047350.163559254,
+   "feasible": true
+  },
+  {
+   "seed": 276394666,
+   "cost": 1049932.6777683566,
+   "feasible": true
+  },
+  {
+   "seed": 3039340446,
+   "cost": 1057298.3959562671,
+   "feasible": true
+  },
+  {
+   "seed": 794641425,
+   "cost": 1059986.2140396787,
+   "feasible": true
+  },
+  {
+   "seed": 1950633975,
+   "cost": 1060544.718165713,
+   "feasible": true
+  },
+  {
+   "seed": 35752687,
+   "cost": 1059879.940141157,
+   "feasible": true
+  },
+  {
+   "seed": 228900306,
+   "cost": 1047122.6912141084,
+   "feasible": true
+  },
+  {
+   "seed": 3460020962,
+   "cost": 1058160.0469888032,
+   "feasible": true
+  },
+  {
+   "seed": 2633365348,
+   "cost": 1059514.1915518953,
+   "feasible": true
+  },
+  {
+   "seed": 892144393,
+   "cost": 1059814.9833781035,
+   "feasible": true
+  },
+  {
+   "seed": 1186365174,
+   "cost": 1059685.2648725216,
+   "feasible": true
+  },
+  {
+   "seed": 355986,
+   "cost": 1057901.8239800553,
+   "feasible": true
+  },
+  {
+   "seed": 1121194254,
+   "cost": 1047866.9461809709,
+   "feasible": true
+  },
+  {
+   "seed": 501656407,
+   "cost": 1059525.6004101895,
+   "feasible": true
+  },
+  {
+   "seed": 3641962307,
+   "cost": 1059046.6621828852,
+   "feasible": true
+  },
+  {
+   "seed": 40962057,
+   "cost": 1060032.0659844752,
+   "feasible": true
+  },
+  {
+   "seed": 3940251046,
+   "cost": 1046601.4676691715,
+   "feasible": true
+  },
+  {
+   "seed": 4023232147,
+   "cost": 1046070.1157085409,
+   "feasible": true
+  },
+  {
+   "seed": 1921391405,
+   "cost": 1060794.2095297896,
+   "feasible": true
+  }
+ ],
+ "test_GWO_vs_elitist": {
+  "p": 0.000856411554987191,
+  "mean_diff": -6402.146369373659
+ }
+}

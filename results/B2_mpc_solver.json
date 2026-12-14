@@ -1,0 +1,898 @@
+{
+  "0MW_0MWh": {
+    "static": 1002055.510430597,
+    "mpc_exact": 1002361.0017146433,
+    "pso": {
+      "250": {
+        "runs": [
+          {
+            "seed": 426605332,
+            "cost": 1023534.6744957243,
+            "max_abs_mismatch": 0.003488283152137228,
+            "max_ramp_violation": 0.0009171663392066876,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2074258746,
+            "cost": 1026700.8965324019,
+            "max_abs_mismatch": 2.6694246023480446,
+            "max_ramp_violation": 27.12046264415119,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1927588218,
+            "cost": 1026786.2721201679,
+            "max_abs_mismatch": 0.01064383059406282,
+            "max_ramp_violation": 53.0,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 4054523301,
+            "cost": 1026216.740332646,
+            "max_abs_mismatch": 0.03039960702994904,
+            "max_ramp_violation": 13.852045293185853,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 874431907,
+            "cost": 1027979.6318361161,
+            "max_abs_mismatch": 0.02635954539937302,
+            "max_ramp_violation": 8.953616416659258,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3472803077,
+            "cost": 1027335.4679313346,
+            "max_abs_mismatch": 0.005922097604752707,
+            "max_ramp_violation": 36.355154569977174,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2376034234,
+            "cost": 1028068.4354188661,
+            "max_abs_mismatch": 0.030366727619821177,
+            "max_ramp_violation": 5.551741583199032,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1293992320,
+            "cost": 1027128.6395166216,
+            "max_abs_mismatch": 0.013415238205197966,
+            "max_ramp_violation": 7.0883727090855615,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 4162889444,
+            "cost": 1026492.3613205878,
+            "max_abs_mismatch": 0.05450744048653178,
+            "max_ramp_violation": 39.54905242380693,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1393161669,
+            "cost": 1027985.5119798828,
+            "max_abs_mismatch": 0.021175584822685778,
+            "max_ramp_violation": 48.77204587848274,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1387112446,
+            "cost": 1027016.087129828,
+            "max_abs_mismatch": 0.030933859642573225,
+            "max_ramp_violation": 38.96892862923829,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 523783519,
+            "cost": 1026180.0033271513,
+            "max_abs_mismatch": 0.06889828219937044,
+            "max_ramp_violation": 25.331214715932177,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 4125399412,
+            "cost": 1024811.0551850274,
+            "max_abs_mismatch": 7.997660741504205,
+            "max_ramp_violation": 36.91845655069369,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2403755551,
+            "cost": 1029666.7843890139,
+            "max_abs_mismatch": 0.06014146181291835,
+            "max_ramp_violation": 66.6895829675093,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 822168423,
+            "cost": 1025487.9655348738,
+            "max_abs_mismatch": 0.03286090132019126,
+            "max_ramp_violation": 15.501859812541227,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 654199863,
+            "cost": 1026826.4903585601,
+            "max_abs_mismatch": 0.006314897399988695,
+            "max_ramp_violation": 6.672858123477653,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2953183066,
+            "cost": 1025827.1463521484,
+            "max_abs_mismatch": 0.031100179449822463,
+            "max_ramp_violation": 52.324623338006546,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3981524837,
+            "cost": 1025959.9799417993,
+            "max_abs_mismatch": 0.03304465270957735,
+            "max_ramp_violation": 3.276249076257784,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 486307790,
+            "cost": 1028796.6357870435,
+            "max_abs_mismatch": 1.190108306993352,
+            "max_ramp_violation": 25.955066916661707,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1464251664,
+            "cost": 1027191.7268170167,
+            "max_abs_mismatch": 0.012826596157992753,
+            "max_ramp_violation": 53.206958854318884,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3155008623,
+            "cost": 1027324.462160757,
+            "max_abs_mismatch": 0.015809976836862916,
+            "max_ramp_violation": 64.15389440927493,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 517449427,
+            "cost": 1028931.6475121052,
+            "max_abs_mismatch": 0.04829430466179474,
+            "max_ramp_violation": 42.82355784336626,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2632397273,
+            "cost": 1025794.7979308828,
+            "max_abs_mismatch": 0.5895840684565883,
+            "max_ramp_violation": 31.35640532620937,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2390509083,
+            "cost": 1025127.3006828321,
+            "max_abs_mismatch": 0.038379703439204604,
+            "max_ramp_violation": 58.34547494378316,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1536667001,
+            "cost": 1027799.4335104196,
+            "max_abs_mismatch": 0.04698907721103751,
+            "max_ramp_violation": 32.071629082455786,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1639699226,
+            "cost": 1024666.5186364821,
+            "max_abs_mismatch": 0.03021178902599786,
+            "max_ramp_violation": 17.35194508505927,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 598484672,
+            "cost": 1028089.1314363107,
+            "max_abs_mismatch": 0.07665789179645799,
+            "max_ramp_violation": 9.690117932049574,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 259106028,
+            "cost": 1025828.6705022791,
+            "max_abs_mismatch": 0.04663955543105658,
+            "max_ramp_violation": 43.0,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2074462846,
+            "cost": 1024983.5062081646,
+            "max_abs_mismatch": 0.3320103616765664,
+            "max_ramp_violation": 37.0275545488889,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1139571657,
+            "cost": 1025761.0466428609,
+            "max_abs_mismatch": 0.02815172686882761,
+            "max_ramp_violation": 22.569230595437233,
+            "final_E_error": 0.0
+          }
+        ],
+        "mean_cost": 1026676.6340509969,
+        "std_cost": 1398.6849762160173,
+        "min_cost": 1023534.6744957243,
+        "max_cost": 1029666.7843890139,
+        "runs_with_ramp_violation_over_1MW": 29,
+        "max_ramp_violation": 66.6895829675093,
+        "max_abs_mismatch": 7.997660741504205
+      },
+      "1000": {
+        "runs": [
+          {
+            "seed": 689028471,
+            "cost": 1026430.2201718133,
+            "max_abs_mismatch": 0.020007052190067043,
+            "max_ramp_violation": 59.14576818848968,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 851504150,
+            "cost": 1022916.3487464685,
+            "max_abs_mismatch": 0.023544942436956262,
+            "max_ramp_violation": 25.571339090132625,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2751795173,
+            "cost": 1025942.2131194456,
+            "max_abs_mismatch": 0.06486632709402329,
+            "max_ramp_violation": 43.0,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2671518614,
+            "cost": 1025459.4862159104,
+            "max_abs_mismatch": 0.04057872681664776,
+            "max_ramp_violation": 44.476109062124124,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1094383099,
+            "cost": 1025974.9242828039,
+            "max_abs_mismatch": 0.02990026009979374,
+            "max_ramp_violation": 78.73542692612284,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 975843821,
+            "cost": 1025016.7650331025,
+            "max_abs_mismatch": 0.040990431881937184,
+            "max_ramp_violation": 39.26450686988474,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1742498285,
+            "cost": 1026854.2434049789,
+            "max_abs_mismatch": 0.019138700094572414,
+            "max_ramp_violation": 46.78544432009849,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1258085813,
+            "cost": 1025425.0840686526,
+            "max_abs_mismatch": 0.02094274509272509,
+            "max_ramp_violation": 31.10872169924704,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3209009546,
+            "cost": 1023434.0289215816,
+            "max_abs_mismatch": 0.030844898466966697,
+            "max_ramp_violation": 19.156416079783256,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1573270550,
+            "cost": 1025552.3517518829,
+            "max_abs_mismatch": 1.666616550247909,
+            "max_ramp_violation": 64.7771773905676,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3022378119,
+            "cost": 1027057.2162360307,
+            "max_abs_mismatch": 0.038835982246837375,
+            "max_ramp_violation": 71.143237620756,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2490523665,
+            "cost": 1026231.1843056189,
+            "max_abs_mismatch": 0.06016247449520051,
+            "max_ramp_violation": 30.58048411725025,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1726115906,
+            "cost": 1025802.5447552642,
+            "max_abs_mismatch": 0.021506013242060362,
+            "max_ramp_violation": 35.71063628704054,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1714630618,
+            "cost": 1024041.0117583394,
+            "max_abs_mismatch": 0.033728077939940704,
+            "max_ramp_violation": 53.64893897614945,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 53086251,
+            "cost": 1029794.0888979529,
+            "max_abs_mismatch": 0.027722742391915745,
+            "max_ramp_violation": 5.554289142982327,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 642033562,
+            "cost": 1022927.7664712737,
+            "max_abs_mismatch": 0.04400844588076325,
+            "max_ramp_violation": 13.835218765836174,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3806719487,
+            "cost": 1025910.8391994654,
+            "max_abs_mismatch": 0.02821258364519963,
+            "max_ramp_violation": 29.65064903377001,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1791895431,
+            "cost": 1027640.8675595412,
+            "max_abs_mismatch": 0.02558229088117514,
+            "max_ramp_violation": 23.82573269343331,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3809186559,
+            "cost": 1025380.6733809487,
+            "max_abs_mismatch": 0.027078135843566997,
+            "max_ramp_violation": 37.86501891901338,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3498235182,
+            "cost": 1025815.7522149051,
+            "max_abs_mismatch": 0.02545819223109902,
+            "max_ramp_violation": 33.87765871119001,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 943183444,
+            "cost": 1026421.4294474237,
+            "max_abs_mismatch": 0.029368644725309423,
+            "max_ramp_violation": 83.03821613842365,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3784283424,
+            "cost": 1021538.9316024696,
+            "max_abs_mismatch": 0.05686175733194432,
+            "max_ramp_violation": 12.892735434927133,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 819232545,
+            "cost": 1025057.9331657884,
+            "max_abs_mismatch": 0.01894241260401941,
+            "max_ramp_violation": 47.41298290442296,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1019092763,
+            "cost": 1026784.0214117961,
+            "max_abs_mismatch": 0.044617424955958995,
+            "max_ramp_violation": 55.617268284535214,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 936891088,
+            "cost": 1024713.6627718745,
+            "max_abs_mismatch": 0.01606360288747055,
+            "max_ramp_violation": 52.180388104647534,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 27732975,
+            "cost": 1026231.5330808561,
+            "max_abs_mismatch": 0.015625144873411045,
+            "max_ramp_violation": 9.507851274067889,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 3815966817,
+            "cost": 1027727.4244105616,
+            "max_abs_mismatch": 0.03644233909835748,
+            "max_ramp_violation": 35.03882332175476,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2539879154,
+            "cost": 1026517.028065153,
+            "max_abs_mismatch": 0.02252481974778675,
+            "max_ramp_violation": 25.1094718222445,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 1801270793,
+            "cost": 1025074.3962526133,
+            "max_abs_mismatch": 0.01452438507703846,
+            "max_ramp_violation": 62.661121257360605,
+            "final_E_error": 0.0
+          },
+          {
+            "seed": 2432525205,
+            "cost": 1024417.620515269,
+            "max_abs_mismatch": 0.04171617174029052,
+            "max_ramp_violation": 42.855683319629236,
+            "final_E_error": 0.0
+          }
+        ],
+        "mean_cost": 1025603.0530406595,
+        "std_cost": 1618.5913148649881,
+        "min_cost": 1021538.9316024696,
+        "max_cost": 1029794.0888979529,
+        "runs_with_ramp_violation_over_1MW": 30,
+        "max_ramp_violation": 83.03821613842365,
+        "max_abs_mismatch": 1.666616550247909
+      }
+    }
+  },
+  "100MW_400MWh": {
+    "static": 1001531.0285993796,
+    "mpc_exact": 1001770.0389830722,
+    "pso": {
+      "250": {
+        "runs": [
+          {
+            "seed": 250159828,
+            "cost": 1027305.9276703618,
+            "max_abs_mismatch": 0.07535724799004129,
+            "max_ramp_violation": 30.831805662223076,
+            "final_E_error": -0.015548901510868518
+          },
+          {
+            "seed": 227254405,
+            "cost": 1027154.0997007466,
+            "max_abs_mismatch": 0.3471963480976683,
+            "max_ramp_violation": 30.631811658125415,
+            "final_E_error": -0.0026241637764314873
+          },
+          {
+            "seed": 2466013350,
+            "cost": 1028318.5825970569,
+            "max_abs_mismatch": 0.8611366536074456,
+            "max_ramp_violation": 32.67337011768012,
+            "final_E_error": -0.0026902158598147707
+          },
+          {
+            "seed": 1703721007,
+            "cost": 1028375.7201008592,
+            "max_abs_mismatch": 0.019894529431439878,
+            "max_ramp_violation": 25.761032993250325,
+            "final_E_error": -0.00446484076266529
+          },
+          {
+            "seed": 1596797503,
+            "cost": 1026121.744188735,
+            "max_abs_mismatch": 0.015441956353242858,
+            "max_ramp_violation": 49.05840081199233,
+            "final_E_error": -0.018838805463474273
+          },
+          {
+            "seed": 2367181459,
+            "cost": 1026619.7623385426,
+            "max_abs_mismatch": 0.019460812645547776,
+            "max_ramp_violation": 45.20643450840382,
+            "final_E_error": -0.0028647810461279732
+          },
+          {
+            "seed": 2278868102,
+            "cost": 1027936.056472979,
+            "max_abs_mismatch": 0.02137614269986443,
+            "max_ramp_violation": 15.164269363889318,
+            "final_E_error": 0.024673310574485185
+          },
+          {
+            "seed": 3121341186,
+            "cost": 1028336.3509732462,
+            "max_abs_mismatch": 0.018454122816137897,
+            "max_ramp_violation": 58.39025540365918,
+            "final_E_error": 0.0009800646567725835
+          },
+          {
+            "seed": 3590241278,
+            "cost": 1028427.2371328396,
+            "max_abs_mismatch": 0.08120327592246213,
+            "max_ramp_violation": 44.87854482518762,
+            "final_E_error": -0.012434117954626345
+          },
+          {
+            "seed": 181970540,
+            "cost": 1028184.2180088519,
+            "max_abs_mismatch": 0.014232779884196134,
+            "max_ramp_violation": 24.13501490048064,
+            "final_E_error": -0.009143904989628027
+          },
+          {
+            "seed": 2813406044,
+            "cost": 1025277.6687612621,
+            "max_abs_mismatch": 0.023254137719504797,
+            "max_ramp_violation": 8.663122059033427,
+            "final_E_error": 0.0031721000559912227
+          },
+          {
+            "seed": 3001337546,
+            "cost": 1027904.8650762506,
+            "max_abs_mismatch": 0.05644211379899389,
+            "max_ramp_violation": 14.53677346414021,
+            "final_E_error": -0.0010113022014479611
+          },
+          {
+            "seed": 3789235901,
+            "cost": 1028427.312369169,
+            "max_abs_mismatch": 0.07734468437774922,
+            "max_ramp_violation": 47.99005518037745,
+            "final_E_error": 0.016596392914493663
+          },
+          {
+            "seed": 323345570,
+            "cost": 1025543.552904719,
+            "max_abs_mismatch": 0.03633161542120433,
+            "max_ramp_violation": 53.0,
+            "final_E_error": 0.005558093345626958
+          },
+          {
+            "seed": 2494077552,
+            "cost": 1026105.4054027043,
+            "max_abs_mismatch": 0.0272534281505159,
+            "max_ramp_violation": 45.559822049038104,
+            "final_E_error": 0.03806372164677896
+          },
+          {
+            "seed": 3383089848,
+            "cost": 1026094.0716317898,
+            "max_abs_mismatch": 0.08666201746291335,
+            "max_ramp_violation": 14.380117306935261,
+            "final_E_error": -0.029170098307417902
+          },
+          {
+            "seed": 2238491217,
+            "cost": 1025941.2410610487,
+            "max_abs_mismatch": 0.04198925139689891,
+            "max_ramp_violation": 30.0,
+            "final_E_error": 0.00992471453480448
+          },
+          {
+            "seed": 3779290654,
+            "cost": 1027064.2359405116,
+            "max_abs_mismatch": 0.04770944613642314,
+            "max_ramp_violation": 34.436196867097834,
+            "final_E_error": -0.014270569353300289
+          },
+          {
+            "seed": 4286818969,
+            "cost": 1027853.9606556661,
+            "max_abs_mismatch": 0.18716185727953416,
+            "max_ramp_violation": 30.0,
+            "final_E_error": -0.005120762216421326
+          },
+          {
+            "seed": 1965161951,
+            "cost": 1030251.2760449038,
+            "max_abs_mismatch": 0.18866433432390295,
+            "max_ramp_violation": 51.10372626492082,
+            "final_E_error": -0.029467354565156256
+          },
+          {
+            "seed": 542333942,
+            "cost": 1029243.2070928153,
+            "max_abs_mismatch": 0.03027263974854577,
+            "max_ramp_violation": 37.78775071204913,
+            "final_E_error": -0.0015200966338397848
+          },
+          {
+            "seed": 3340333998,
+            "cost": 1028333.596145302,
+            "max_abs_mismatch": 0.15231883860678863,
+            "max_ramp_violation": 59.144681353771404,
+            "final_E_error": -0.007940786921949439
+          },
+          {
+            "seed": 1643141823,
+            "cost": 1029027.4453374718,
+            "max_abs_mismatch": 0.005334238765726695,
+            "max_ramp_violation": 43.0032743210175,
+            "final_E_error": 0.004542925875057335
+          },
+          {
+            "seed": 1577509414,
+            "cost": 1028442.4750248268,
+            "max_abs_mismatch": 0.02240622675708437,
+            "max_ramp_violation": 62.273740688566846,
+            "final_E_error": 0.006193250692831498
+          },
+          {
+            "seed": 3449645053,
+            "cost": 1028027.6479891153,
+            "max_abs_mismatch": 0.0266652673938097,
+            "max_ramp_violation": 36.98388171352735,
+            "final_E_error": -0.007935251252519038
+          },
+          {
+            "seed": 3151096760,
+            "cost": 1025770.9865346029,
+            "max_abs_mismatch": 0.02156337196788627,
+            "max_ramp_violation": 40.20092996419544,
+            "final_E_error": -0.0017873419317595562
+          },
+          {
+            "seed": 3528040889,
+            "cost": 1028916.7810631231,
+            "max_abs_mismatch": 0.11217012511770008,
+            "max_ramp_violation": 26.980402973036803,
+            "final_E_error": 0.011445408453084838
+          },
+          {
+            "seed": 3999599695,
+            "cost": 1027251.7934411447,
+            "max_abs_mismatch": 0.03432549895205739,
+            "max_ramp_violation": 45.43162916323536,
+            "final_E_error": 0.008618700017791525
+          },
+          {
+            "seed": 3377744745,
+            "cost": 1029147.6769537521,
+            "max_abs_mismatch": 0.051692303797608474,
+            "max_ramp_violation": 51.78824109210302,
+            "final_E_error": -0.017908910424267788
+          },
+          {
+            "seed": 2305427592,
+            "cost": 1028836.0179457322,
+            "max_abs_mismatch": 14.093734212017353,
+            "max_ramp_violation": 53.655512081229546,
+            "final_E_error": 0.009137298191319587
+          }
+        ],
+        "mean_cost": 1027674.6972186712,
+        "std_cost": 1264.753503874794,
+        "min_cost": 1025277.6687612621,
+        "max_cost": 1030251.2760449038,
+        "runs_with_ramp_violation_over_1MW": 30,
+        "max_ramp_violation": 62.273740688566846,
+        "max_abs_mismatch": 14.093734212017353
+      },
+      "1000": {
+        "runs": [
+          {
+            "seed": 4090339958,
+            "cost": 1027436.6693344873,
+            "max_abs_mismatch": 0.02781859187439295,
+            "max_ramp_violation": 21.165999097803507,
+            "final_E_error": -0.011344018797501576
+          },
+          {
+            "seed": 1322327956,
+            "cost": 1027818.2157995871,
+            "max_abs_mismatch": 0.08853139105349328,
+            "max_ramp_violation": 18.031774305795864,
+            "final_E_error": 0.0016401885170012065
+          },
+          {
+            "seed": 1231488009,
+            "cost": 1027466.7416098799,
+            "max_abs_mismatch": 0.04916838405074486,
+            "max_ramp_violation": 29.99224339870871,
+            "final_E_error": -0.034235366464457684
+          },
+          {
+            "seed": 2091627462,
+            "cost": 1026088.2345759391,
+            "max_abs_mismatch": 0.053264590908156606,
+            "max_ramp_violation": 30.987894382730985,
+            "final_E_error": 0.0016586953354646994
+          },
+          {
+            "seed": 625766623,
+            "cost": 1026777.048422154,
+            "max_abs_mismatch": 0.04471713366410768,
+            "max_ramp_violation": 7.611515370647659,
+            "final_E_error": 0.017705379111561115
+          },
+          {
+            "seed": 1767474691,
+            "cost": 1023498.5766602957,
+            "max_abs_mismatch": 0.05182807553728708,
+            "max_ramp_violation": 30.313618293752256,
+            "final_E_error": -0.013542202851795082
+          },
+          {
+            "seed": 96820987,
+            "cost": 1026506.9459081602,
+            "max_abs_mismatch": 0.055280708376358234,
+            "max_ramp_violation": 53.0,
+            "final_E_error": 0.0054070778375887585
+          },
+          {
+            "seed": 428600939,
+            "cost": 1026562.0845795182,
+            "max_abs_mismatch": 0.08223770616541515,
+            "max_ramp_violation": 31.56672274813954,
+            "final_E_error": 0.008692560965585017
+          },
+          {
+            "seed": 2092138723,
+            "cost": 1023404.2202986912,
+            "max_abs_mismatch": 0.04331867070527551,
+            "max_ramp_violation": 24.53131133750358,
+            "final_E_error": -0.007775874987714815
+          },
+          {
+            "seed": 2882639047,
+            "cost": 1028470.8490553586,
+            "max_abs_mismatch": 0.047863563642067675,
+            "max_ramp_violation": 40.397415736685176,
+            "final_E_error": -0.04276215735950473
+          },
+          {
+            "seed": 3641154947,
+            "cost": 1026322.5744691829,
+            "max_abs_mismatch": 0.07304207159222642,
+            "max_ramp_violation": 54.06317643382687,
+            "final_E_error": -0.017344416868752432
+          },
+          {
+            "seed": 1003865123,
+            "cost": 1030196.7712765287,
+            "max_abs_mismatch": 0.03233421528761937,
+            "max_ramp_violation": 0.0,
+            "final_E_error": -0.00451395927788667
+          },
+          {
+            "seed": 1607652157,
+            "cost": 1027264.2402566164,
+            "max_abs_mismatch": 0.05233181491621508,
+            "max_ramp_violation": 46.54131455996969,
+            "final_E_error": -0.005803674950414006
+          },
+          {
+            "seed": 874802976,
+            "cost": 1025648.2769361136,
+            "max_abs_mismatch": 0.049229727518422806,
+            "max_ramp_violation": 76.25440049656305,
+            "final_E_error": 0.003511374725405858
+          },
+          {
+            "seed": 2973884483,
+            "cost": 1028410.2234923132,
+            "max_abs_mismatch": 0.04512297799101361,
+            "max_ramp_violation": 32.863345865353665,
+            "final_E_error": 0.011185486699474723
+          },
+          {
+            "seed": 1320443177,
+            "cost": 1029321.042318607,
+            "max_abs_mismatch": 0.06495830797734925,
+            "max_ramp_violation": 32.75900298177993,
+            "final_E_error": 0.01701954111933901
+          },
+          {
+            "seed": 448429439,
+            "cost": 1027320.8060264754,
+            "max_abs_mismatch": 0.05566157209341327,
+            "max_ramp_violation": 31.362707278051744,
+            "final_E_error": 0.0013670304579704862
+          },
+          {
+            "seed": 2478701042,
+            "cost": 1026693.1056285612,
+            "max_abs_mismatch": 0.01926383793761488,
+            "max_ramp_violation": 47.50991530061734,
+            "final_E_error": -0.0005235425673788541
+          },
+          {
+            "seed": 2858652735,
+            "cost": 1025148.3100235083,
+            "max_abs_mismatch": 0.06105641251792804,
+            "max_ramp_violation": 21.74574946865414,
+            "final_E_error": 0.0034553579459668526
+          },
+          {
+            "seed": 3859106106,
+            "cost": 1024649.4234740224,
+            "max_abs_mismatch": 0.07076686170785251,
+            "max_ramp_violation": 13.264513205056339,
+            "final_E_error": 0.025719037969821557
+          },
+          {
+            "seed": 20710648,
+            "cost": 1028660.0452930098,
+            "max_abs_mismatch": 0.04020247992957593,
+            "max_ramp_violation": 33.44159298805525,
+            "final_E_error": 0.0008400956451737329
+          },
+          {
+            "seed": 4088036623,
+            "cost": 1028748.9090073344,
+            "max_abs_mismatch": 0.0412140908983929,
+            "max_ramp_violation": 29.95721146971065,
+            "final_E_error": -0.005217241662705874
+          },
+          {
+            "seed": 1842902878,
+            "cost": 1026667.8352808335,
+            "max_abs_mismatch": 0.08152429029837549,
+            "max_ramp_violation": 35.771759937108726,
+            "final_E_error": -0.029244328503096995
+          },
+          {
+            "seed": 4232837872,
+            "cost": 1027180.2302205877,
+            "max_abs_mismatch": 0.7000433358998635,
+            "max_ramp_violation": 22.26196456675291,
+            "final_E_error": 0.007511572716168757
+          },
+          {
+            "seed": 1890428274,
+            "cost": 1028195.8879057255,
+            "max_abs_mismatch": 0.0450791418152221,
+            "max_ramp_violation": 23.370450409845887,
+            "final_E_error": 0.022350918630507977
+          },
+          {
+            "seed": 2393449402,
+            "cost": 1027007.817461617,
+            "max_abs_mismatch": 0.05343390223174538,
+            "max_ramp_violation": 43.0,
+            "final_E_error": 0.018711310944809156
+          },
+          {
+            "seed": 278544387,
+            "cost": 1028346.2472039728,
+            "max_abs_mismatch": 0.04914172894632429,
+            "max_ramp_violation": 92.34673059290168,
+            "final_E_error": 0.0023694031518175507
+          },
+          {
+            "seed": 2482542515,
+            "cost": 1025511.8674802199,
+            "max_abs_mismatch": 0.03572481225091906,
+            "max_ramp_violation": 30.0,
+            "final_E_error": -0.0047752324825296455
+          },
+          {
+            "seed": 1692149792,
+            "cost": 1025889.5324755978,
+            "max_abs_mismatch": 0.03748051628213034,
+            "max_ramp_violation": 57.92799824028134,
+            "final_E_error": 0.0005613600756078085
+          },
+          {
+            "seed": 2512553301,
+            "cost": 1027156.1202391067,
+            "max_abs_mismatch": 0.041316198875847476,
+            "max_ramp_violation": 22.19129337934544,
+            "final_E_error": -0.00393679680686887
+          }
+        ],
+        "mean_cost": 1026945.6284238001,
+        "std_cost": 1569.4536828809169,
+        "min_cost": 1023404.2202986912,
+        "max_cost": 1030196.7712765287,
+        "runs_with_ramp_violation_over_1MW": 29,
+        "max_ramp_violation": 92.34673059290168,
+        "max_abs_mismatch": 0.7000433358998635
+      }
+    }
+  }
+}
